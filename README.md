@@ -39,7 +39,7 @@
 
 9. Count the total number of coins detected.
 
-10. Stop the program.
+ 10. Stop the program.
 
 
 
