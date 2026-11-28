@@ -39,7 +39,10 @@
 
 9. Count the total number of coins detected.
 
-10. End the program
+10. Stop the program.
+
+
+
 
 ## PROGRAM
 ### DEVELOPED BY : DIVYA PRIYA S
