@@ -4,7 +4,7 @@
 
  To detect and count coins in an image using OpenCV and Python image processing techniques.
 
-## SOFTWARE REQUIREMENTS
+## SOFTWARE REQUIRMENTS
 
 - Python
 
